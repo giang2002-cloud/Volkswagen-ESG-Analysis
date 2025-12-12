@@ -1,5 +1,7 @@
 ## ESG Metrics Compliance Analysis – Volkswagen AG
 ### Project Overview
+<img width="1311" height="736" alt="image" src="https://github.com/user-attachments/assets/200206cb-15f1-4516-9935-7ebf77a3f0fa" />
+
 This project evaluates Volkswagen AG’s sustainability reporting compliance against ESG disclosure standards, with a focus on emissions metrics and workforce metrics. It benchmarks the company’s reporting against ESRS (E1, S1), IFRS S2, and GRI (305, 401–406).
 
 The analysis uses Volkswagen AG’s 2024 sustainability report, structured compliance scoring, and tabular disclosures. Each criterion is scored as follows:
